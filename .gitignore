@@ -1,0 +1,45 @@
+# ── Raw EPA downloads (large national files) ──────────────────
+raw_data_main/epa/zips/
+raw_data_main/epa/hourly_*.csv
+
+# ── Weather data ───────────────────────────────────────────────
+raw_data_main/weather/
+
+# ── Final dataset (large) ──────────────────────────────────────
+Data/boston_aqi_hourly.csv
+
+# ── Trained model files (large) ───────────────────────────────
+*.pkl
+*.joblib
+
+# ── Virtual environment ────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Python cache ───────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Jupyter checkpoints ────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── IDE files ──────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── OS files ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Meteostat patch backup ─────────────────────────────────────
+*.bak
+
+# ── Download reports ───────────────────────────────────────────
+raw_data_main/epa/download_report_*.txt
+
+# ── Filtered EPA CSVs (too large for GitHub) ──────────────────
+raw_data_main/epa/filtered/
